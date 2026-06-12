@@ -7,8 +7,9 @@ A classic memory game built with vanilla HTML, CSS, and JavaScript. Watch the pa
 - **4 colored pads** — green, red, yellow, blue with distinct tones
 - **Synthesized audio** — Web Audio API generates all sounds dynamically (no files needed)
 - **Progressive difficulty** — sequence speed increases with each round
+- **Round celebration** — all pads flash when you complete a round
 - **Strict mode** — any mistake resets the game from scratch
-- **High score** — your best run persists in browser storage
+- **High score** — your best run persists in browser storage (localStorage)
 - **Keyboard support** — play with keys (`1`, `2`, `3`, `4` or `Q`, `W`, `E`, `R`)
 - **Responsive design** — works on desktop, tablet, and mobile
 - **Zero dependencies** — no frameworks, no libraries, no external assets
