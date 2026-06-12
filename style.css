@@ -275,6 +275,17 @@ footer {
   line-height: 1.5;
 }
 
+footer kbd {
+  display: inline-block;
+  padding: 1px 6px;
+  font-size: 0.75rem;
+  font-family: inherit;
+  background: var(--card);
+  border: 1px solid #444;
+  border-radius: 4px;
+  color: #ccc;
+}
+
 /* --- Responsive --- */
 @media (max-width: 400px) {
   .simon-board {
