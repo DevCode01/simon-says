@@ -132,6 +132,13 @@ class SimonGame {
     setTimeout(() => this.deactivatePad(index), duration);
   }
 
+  flashAll(duration = 200) {
+    this.pads.forEach((_, i) => {
+      setTimeout(() => this.activatePad(i), i * 80);
+      setTimeout(() => this.deactivatePad(i), i * 80 + duration);
+    });
+  }
+
   // ---- Sequence display ----
   showSequence() {
     this.isShowingSequence = true;
@@ -171,6 +178,9 @@ class SimonGame {
   }
 
   nextRound() {
+    if (this.round > 0) {
+      this.flashAll(150);
+    }
     this.round++;
     this.roundDisplay.textContent = this.round;
     this.scoreDisplay.textContent = this.round - 1;
